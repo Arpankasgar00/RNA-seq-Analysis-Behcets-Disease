@@ -1,0 +1,37 @@
+BIOLOGICAL INTERPRETATION
+RNA-seq analysis of neutrophils in Behcet's disease
+Dataset: GSE205867
+
+1. UPREGULATED GENES
+GO enrichment analysis identified enrichment in ribosome biogenesis,
+cytoplasmic translation, rRNA processing, protein biosynthesis,
+and adaptive immune response.
+
+These findings suggest changes in gene-expression programmes
+associated with ribosomal and protein-production processes.
+
+2. DOWNREGULATED GENES
+Enriched GO terms included GPCR signalling and inflammatory response.
+GPCR signalling: 53 overlapping genes; g:SCS-adjusted p = 0.00160.
+Inflammatory response: 64 overlapping genes; g:SCS-adjusted p = 0.00470.
+
+Several genes associated with inflammatory signalling and chemotaxis
+showed reduced expression, including CSF1R, CCR3, CXCL8, CXCL6,
+CXCL1, CCL3 and CCL4.
+
+3. OVERALL INTERPRETATION
+The results indicate altered transcriptional patterns in peripheral
+neutrophils from Behcet's disease patients compared with healthy controls.
+Both increased expression of ribosomal-related programmes and reduced
+expression of selected inflammatory and GPCR-associated genes were observed.
+
+4. LIMITATIONS
+GO enrichment identifies over-represented gene sets; it does not directly
+measure pathway activity or prove biological mechanisms.
+The findings are based on bulk RNA-seq and require independent validation.
+Results should be interpreted in the context of the study sample size
+and potential differences in neutrophil states.
+
+Analysis: DESeq2 differential expression and g:Profiler GO enrichment.
+Differential expression threshold: adjusted p-value < 0.05.
+Enrichment correction: g:SCS.
