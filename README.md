@@ -176,8 +176,7 @@ To execute the workflow:
 source("scripts/run_analysis.R")
 ```
 
-The script uses the existing differential expression results when available. To rerun the DESeq2 calculation, remove or rename `results/differential_expression.csv` before running the script.
-
+The DESeq2 differential-expression results are provided in `results/differential_expression.csv`. The script loads these precomputed results and performs gene annotation, GO enrichment, and downstream reporting. Reproducing the DESeq2 calculation requires running the DESeq2 analysis separately.
 GO enrichment uses the g:Profiler service, so results may vary with updates to its annotation resources.
 
 ## Limitations
